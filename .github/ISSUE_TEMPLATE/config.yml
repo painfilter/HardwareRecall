@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📧 Email (fallback)
+    url: mailto:info@painfilter.de
+    about: Not on GitHub? Email works too.
+  - name: 🌐 painfilter.de
+    url: https://painfilter.de
+    about: About HardwareRecall and Painfilter.
