@@ -16,7 +16,7 @@ Open a **[New Issue](../../issues/new/choose)** and pick a template:
 A quick search of existing issues first helps avoid duplicates — a 👍 on a
 report that's already there is just as useful as a new one.
 
-Prefer email? **info@painfilter.de** works too.
+Prefer email? **support@painfilter.de** works too.
 
 ## What to include for a bug
 
